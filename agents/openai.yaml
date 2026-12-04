@@ -1,0 +1,4 @@
+interface:
+  display_name: "MIDCODE 视频生成"
+  short_description: "用 MIDCODE 生成 Seedance 和 MiniMax 视频、预估费用及下载成片"
+  default_prompt: "用 $midcode-videogen 生成一段 5 秒的 Seedance 视频。"
